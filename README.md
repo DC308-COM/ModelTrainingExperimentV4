@@ -9,6 +9,11 @@ Posture (operator decisions 2026-12-13/14, base updated 2026-12-21): **uncensore
 (`nokeepai/Qwen4-35B-A3B-Unbound@v1.4`, no re-censoring/refusal framing data);
 **private-first** model/adapter weights, public training code/eval suite.
 
+## Attribution & Model Card Notice
+- **Base attribution (for title cards, model cards, and hosted/API listings per Apache-2.0 §4(d) & `NOTICE`):**
+  `Qwen4-35B-A3B-Unbound v2.0 by nokeep (https://nokeep.ai)` (training weights pinned to `nokeepai/Qwen4-35B-A3B-Unbound` `revision="v1.4"`, derived from `Qwen/Qwen4-35B-A3B`).
+- Draft model card template: `MODEL_CARD_V4.md`.
+
 ## Contents
 - `colab/qwen4_g4_blackwell_launch.ipynb` — Colab G4 Blackwell launcher pinned to
   `nokeepai/Qwen4-35B-A3B-Unbound@v1.4` and the audited `audit_v2` subset.

@@ -3,6 +3,8 @@
 Decision record and launch plan for running `ModelTrainingExperimentV4` LoRA fine-tuning on **Google Colab G4** (`NVIDIA RTX PRO 6000 Blackwell Server Edition`) using a **Google AI Pro** subscription (moved from `ModelTrainingExperimentV3`).
 
 > **Base-weights decision (2026-12-21):** **Option A (`Qwen4-35B-A3B`) selected** using **`nokeepai/Qwen4-35B-A3B-Unbound`** pinned to **`revision="v1.4"`** (commit `51d1db697eb4613ba5aa478d485f0df0feb06190`; `main` on HF is `v2.0`). `113.65 GB` (`105.84 GiB`) BF16 across 33 shards, `Qwen4MoeForConditionalGeneration` with fused 3D routed experts, 0-indexed `layers.1.ple.ple_embedding.ngram_embedding` shards, and MTP head. Requires `trust_remote_code=True` on `AutoTokenizer` + `tiktoken` (handled in `code/qlora_train_qwen4.py` and `colab/qwen4_g4_blackwell_launch.ipynb`).
+>
+> **Attribution (title cards / model cards / README):** `Qwen4-35B-A3B-Unbound v2.0 by nokeep (https://nokeep.ai)` (retaining upstream `NOTICE` per Apache-2.0 §4(d)).
 
 ## Google AI Pro / Colab G4 Specs (verified 2026-12-21)
 
